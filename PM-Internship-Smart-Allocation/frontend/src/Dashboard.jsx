@@ -15,15 +15,17 @@ function Dashboard({ email }) {
   const [recommendationError, setRecommendationError] = useState('');
   const [applyingId, setApplyingId] = useState(null);
 
-  useEffect(() => {
-    fetc('https://pm-internship-smart-allocation-p1d5.onrender.com/api/profile/${encodeURIComponent(email)}')
-      .then(response => {
-        if (!response.ok) throw new Error('Unable to load candidate profile');
-        return response.json();
-      })
-      .then(data => setProfile(data))
-      .catch(err => setError(err.message));
-  }, [email]);
+   useEffect(() => {
+  fetch(`https://pm-internship-smart-allocation-p1d5.onrender.com/api/profile/${encodeURIComponent(email)}`)
+    .then(response => {
+      if (!response.ok) {
+        throw new Error('Unable to load candidate profile');
+      }
+      return response.json();
+    })
+    .then(data => setProfile(data))
+    .catch(err => setError(err.message));
+}, [email]);
 
   useEffect(() => {
     fetch('https://pm-internship-smart-allocation-p1d5.onrender.com/api/internships')
