@@ -157,7 +157,7 @@ node server.js
 Backend URL:
 
 ```text
-https://pm-internship-smart-allocation-p1d5.onrender.com?utm_source=chatgpt.com
+https://pm-internship-smart-allocation-p1d5.onrender.com
 ```
 
 ### 3. Frontend Setup
