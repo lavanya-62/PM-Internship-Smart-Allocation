@@ -144,7 +144,7 @@ const matchesStatus =
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/company/internships/${company.user_id}`
+       'https://pm-internship-smart-allocation-p1d5.onrender.com /api/company/internships/${company.user_id}'
       );
 
       const data = await response.json();
@@ -171,7 +171,7 @@ const matchesStatus =
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/company/applicants/${company.user_id}`
+        `https://pm-internship-smart-allocation-p1d5.onrender.com/api/company/applicants/${company.user_id}`
       );
 
       const data = await response.json();
@@ -198,7 +198,7 @@ const matchesStatus =
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/company/allocations/${company.user_id}`
+        `https://pm-internship-smart-allocation-p1d5.onrender.com/api/company/allocations/${company.user_id}`
       );
 
       const data = await response.json();
@@ -229,7 +229,7 @@ const matchesStatus =
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/company/allocate/${company.user_id}`,
+        `https://pm-internship-smart-allocation-p1d5.onrender.com/api/company/allocate/${company.user_id}`,
         {
           method: 'POST'
         }
@@ -387,7 +387,7 @@ const resetForm = () => {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/company/internships',
+        'https://pm-internship-smart-allocation-p1d5.onrender.com/api/company/internships',
         {
           method: 'POST',
           headers: {
@@ -460,7 +460,7 @@ const resetForm = () => {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/company/internships/${editingId}/${company.user_id}`,
+        `https://pm-internship-smart-allocation-p1d5.onrender.com/api/company/internships/${editingId}/${company.user_id}`,
         {
           method: 'PUT',
           headers: {
@@ -505,7 +505,7 @@ const resetForm = () => {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/company/internships/${internshipId}/${company.user_id}`,
+        `https://pm-internship-smart-allocation-p1d5.onrender.com/api/company/internships/${internshipId}/${company.user_id}`,
         {
           method: 'DELETE'
         }

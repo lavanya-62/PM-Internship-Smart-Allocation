@@ -465,7 +465,7 @@ function Registration({ onSuccess, onSwitchAccount }) {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/register',
+        'https://pm-internship-smart-allocation-p1d5.onrender.com/api/register',
         {
           method: 'POST',
           headers: {

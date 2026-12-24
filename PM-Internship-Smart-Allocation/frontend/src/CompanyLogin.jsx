@@ -16,7 +16,7 @@ function CompanyLogin({ onLoginSuccess, onRegisterClick }) {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/company/login',
+        'https://pm-internship-smart-allocation-p1d5.onrender.com/api/company/login',
         {
           method: 'POST',
           headers: {

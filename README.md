@@ -210,7 +210,7 @@ It helps simplify the internship selection process, improves transparency and su
 - Resume parsing and automated skill extraction
 - Email and notification integration
 - Advanced analytics and reporting
-- Cloud deployment and scalability
+- Improved cloud scalability and performance
 - Enhanced candidate recommendation techniques
 
 ## Repository

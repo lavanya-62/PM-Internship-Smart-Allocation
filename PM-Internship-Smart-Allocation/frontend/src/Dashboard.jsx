@@ -16,7 +16,7 @@ function Dashboard({ email }) {
   const [applyingId, setApplyingId] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/profile/${encodeURIComponent(email)}`)
+    fetc('https://pm-internship-smart-allocation-p1d5.onrender.com/api/profile/${encodeURIComponent(email)}')
       .then(response => {
         if (!response.ok) throw new Error('Unable to load candidate profile');
         return response.json();
@@ -26,7 +26,7 @@ function Dashboard({ email }) {
   }, [email]);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/internships')
+    fetch('https://pm-internship-smart-allocation-p1d5.onrender.com/api/internships')
       .then(response => {
         if (!response.ok) throw new Error('Unable to load internships');
         return response.json();
@@ -38,7 +38,7 @@ function Dashboard({ email }) {
   const fetchApplications = async candidateId => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/applications/${candidateId}`
+        `https://pm-internship-smart-allocation-p1d5.onrender.com/api/applications/${candidateId}`
       );
       if (!response.ok) throw new Error('Unable to load applications');
 
@@ -53,7 +53,7 @@ function Dashboard({ email }) {
   const fetchRecommendations = async candidateId => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/recommendations/${candidateId}`
+        `https://pm-internship-smart-allocation-p1d5.onrender.com/api/recommendations/${candidateId}`
       );
       if (!response.ok) throw new Error('Unable to load recommendations');
 
@@ -76,7 +76,7 @@ function Dashboard({ email }) {
     setApplyingId(internshipId);
 
     try {
-      const response = await fetch('http://localhost:5000/api/apply', {
+      const response = await fetch('https://pm-internship-smart-allocation-p1d5.onrender.com/api/apply', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
