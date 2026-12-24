@@ -1,0 +1,486 @@
+
+/* ==========================================
+   PM INTERNSHIP - COMPANY PORTAL DESIGN
+   Pathify Inspired Navy + Teal Theme
+========================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.company-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #0b1129;
+  font-family: "Segoe UI", Arial, sans-serif;
+  padding: 12px;
+  color: #263653;
+}
+
+/* SIDEBAR */
+
+.company-sidebar {
+  width: 245px;
+  min-width: 245px;
+  background: #151f42;
+  color: white;
+  padding: 28px 16px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  border-radius: 15px 0 0 15px;
+}
+
+.company-sidebar h2 {
+  font-size: 19px;
+  color: white;
+  margin-bottom: 7px;
+}
+
+.company-sidebar p {
+  color: #8fa8ce;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 38px;
+}
+
+.company-sidebar button {
+  width: 100%;
+  padding: 14px 13px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #c4cee4;
+  text-align: left;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.25s ease;
+}
+
+.company-sidebar button:hover,
+.company-sidebar button.active {
+  background: #438b9e;
+  color: white;
+  box-shadow: 0 5px 14px rgba(40, 130, 155, 0.2);
+}
+
+.company-sidebar .company-logout {
+  margin-top: auto;
+  background: #253456;
+  color: #f0c8c8;
+  text-align: center;
+}
+
+.company-sidebar .company-logout:hover {
+  background: #a84250;
+  color: white;
+}
+
+/* MAIN CONTENT */
+
+.company-main {
+  flex: 1;
+  padding: 25px 28px 35px;
+  min-width: 0;
+  background: #f1f4fb;
+  border-radius: 0 15px 15px 0;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+
+.company-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 20px 25px;
+  border: 1px solid #e7eaf1;
+  border-radius: 12px;
+  margin-bottom: 28px;
+  box-shadow: 0 4px 13px rgba(28, 45, 80, 0.045);
+}
+
+.company-header h2 {
+  color: #192746;
+  font-size: 22px;
+  font-weight: 750;
+}
+
+.company-header p {
+  color: #438b9e;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+/* DASHBOARD CARDS */
+
+.company-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 19px;
+  margin-top: 24px;
+}
+
+.company-card {
+  position: relative;
+  background: white;
+  padding: 24px;
+  border-radius: 13px;
+  border: 1px solid #e7eaf1;
+  box-shadow: 0 4px 13px rgba(28, 45, 80, 0.045);
+  border-left: 4px solid #438b9e;
+  transition: 0.25s ease;
+  min-width: 0;
+}
+
+.company-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(28, 45, 80, 0.09);
+}
+
+.company-card h3 {
+  color: #8995a9;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.company-card h1 {
+  color: #1d3153;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.company-cards .company-card:nth-child(1) {
+  border-left-color: #438b9e;
+}
+
+.company-cards .company-card:nth-child(2) {
+  border-left-color: #8066b5;
+}
+
+.company-cards .company-card:nth-child(3) {
+  border-left-color: #36a77c;
+}
+
+.company-cards .company-card:nth-child(4) {
+  border-left-color: #d76c72;
+}
+
+.company-cards .company-card:nth-child(5) {
+  border-left-color: #dda64e;
+}
+
+.company-cards .company-card:nth-child(6) {
+  border-left-color: #4776bd;
+}
+
+/* WELCOME AND SECTIONS */
+
+.company-welcome,
+.company-section {
+  background: white;
+  padding: 27px;
+  margin-top: 23px;
+  border-radius: 13px;
+  border: 1px solid #e7eaf1;
+  box-shadow: 0 4px 13px rgba(28, 45, 80, 0.045);
+}
+
+.company-welcome h2,
+.company-section h2 {
+  color: #1d3153;
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.company-welcome p,
+.company-section p {
+  color: #7e8ba1;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* FORMS */
+
+.company-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 650px;
+  margin: 25px auto;
+}
+
+.company-section form input,
+.company-section form textarea,
+.company-section form select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #263c5d;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.company-section form input::placeholder,
+.company-section form textarea::placeholder {
+  color: #9aa5b5;
+}
+
+.company-section form input:focus,
+.company-section form textarea:focus,
+.company-section form select:focus {
+  border-color: #438b9e;
+  box-shadow: 0 0 0 3px rgba(67, 139, 158, 0.12);
+}
+
+.company-section form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.company-section form button {
+  width: 100%;
+  padding: 13px;
+  background: #438b9e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.company-section form button:hover {
+  background: #286b80;
+}
+
+.company-section form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.company-section > h2 {
+  margin-bottom: 23px;
+}
+
+/* REPORT SEARCH AND FILTER */
+
+.report-filters {
+  display: flex;
+  gap: 13px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.report-filters input,
+.report-filters select {
+  padding: 12px 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+  background: white;
+  color: #263c5d;
+  font-weight: 500;
+}
+
+.report-filters input::placeholder {
+  color: #929eaf;
+  opacity: 1;
+}
+
+.report-filters input:focus,
+.report-filters select:focus {
+  border-color: #438b9e;
+  box-shadow: 0 0 0 3px rgba(67, 139, 158, 0.1);
+}
+
+/* CHARTS */
+
+.company-chart-section {
+  background: white;
+  padding: 25px;
+  margin-top: 23px;
+  border-radius: 13px;
+  border: 1px solid #e7eaf1;
+  box-shadow: 0 4px 13px rgba(28, 45, 80, 0.045);
+  width: 100%;
+  min-width: 0;
+}
+
+.company-chart-section h2 {
+  font-size: 18px;
+  color: #1d3153;
+  margin-bottom: 20px;
+}
+
+.company-chart-section .recharts-responsive-container {
+  margin: auto;
+}
+
+/* TABLES */
+
+.company-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+  background: white;
+  font-size: 12px;
+}
+
+.company-section th {
+  background: #eaf2f5;
+  color: #34536d;
+  font-weight: 700;
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid #dce6ec;
+}
+
+.company-section td {
+  color: #53647d;
+  padding: 13px 12px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.company-section tr:hover td {
+  background: #f6fafb;
+}
+
+/* BUTTONS */
+
+.company-section button,
+.company-welcome button {
+  border-radius: 7px;
+  transition: 0.2s ease;
+}
+
+.delete-btn {
+  background: #d76c72;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 12px;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.delete-btn:hover {
+  background: #b84753;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .company-sidebar {
+    width: 215px;
+    min-width: 215px;
+  }
+
+  .company-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .company-main {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .company-layout {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .company-sidebar {
+    width: 100%;
+    min-width: 0;
+    border-radius: 0;
+    padding: 18px;
+  }
+
+  .company-sidebar p {
+    margin-bottom: 15px;
+  }
+
+  .company-sidebar button {
+    width: auto;
+    display: inline-block;
+    padding: 10px;
+    margin-right: 5px;
+    font-size: 11px;
+  }
+
+  .company-sidebar .company-logout {
+    margin-top: 10px;
+  }
+
+  .company-main {
+    border-radius: 0;
+    padding: 17px;
+  }
+
+  .company-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .company-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .company-section {
+    overflow-x: auto;
+  }
+
+  .company-section table {
+    min-width: 600px;
+  }
+}
+
+@media (max-width: 480px) {
+  .company-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .company-card {
+    padding: 20px;
+  }
+
+  .company-header h2 {
+    font-size: 19px;
+  }
+
+  .company-main {
+    padding: 13px;
+  }
+
+  .company-welcome,
+  .company-section,
+  .company-chart-section {
+    padding: 18px;
+  }
+
+  .report-filters {
+    flex-direction: column;
+  }
+
+  .report-filters input,
+  .report-filters select {
+    width: 100%;
+  }
+}
